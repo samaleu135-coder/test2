@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A gentle, peer-support community for people living with melancholia—share stories, find groups, and access grounding resources."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>Haven Community — Melancholia Patients’ Community</title>
+
+    <link rel="preload" href="./community-home.png" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop stop-color='%23c7d2fe'/%3E%3Cstop offset='1' stop-color='%23ffd6cc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M20 33c0-7 5-13 12-13s12 6 12 13c0 8-7 14-12 18-5-4-12-10-12-18z' fill='%23312e81' opacity='.92'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar" role="banner">
+      <div class="container topbar__inner">
+        <a class="brand" href="./" aria-label="Haven Community home">
+          <span class="brand__mark" aria-hidden="true">H</span>
+          <span class="brand__text">Haven Community</span>
+        </a>
+
+        <button
+          class="icon-button topbar__menu"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          data-menu-button
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#stories">Stories</a>
+          <a href="#groups">Groups</a>
+          <a href="#resources">Resources</a>
+          <a href="#guidelines">Guidelines</a>
+          <a class="nav__cta" href="#join">Join</a>
+        </nav>
+
+        <button
+          class="icon-button"
+          type="button"
+          aria-label="Toggle theme"
+          data-theme-toggle
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" class="main" role="main">
+      <section class="hero" aria-label="Intro">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="pill">Melancholia patients’ community</p>
+            <h1>Soft place. Real people. Small steps forward.</h1>
+            <p class="lede">
+              Haven is a peer-support space for people living with melancholia.
+              Share what today feels like, find a group, and access grounding
+              tools—at your own pace.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#join">Join the community</a>
+              <a class="button button--ghost" href="#stories">Read community stories</a>
+            </div>
+
+            <div class="notice" role="note" aria-label="Safety note">
+              <strong>Important:</strong> This is not medical care. If you’re in
+              immediate danger or considering self-harm, contact your local
+              emergency number or a crisis hotline in your country.
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-label="Community preview">
+            <figure class="phone">
+              <img
+                src="./community-home.png"
+                alt="A calming community app preview showing stories, mood check-in, and quick actions."
+                loading="eager"
+              />
+              <figcaption>
+                A gentle, low-pressure interface—stories, groups, resources, and
+                breathing space.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2>What this community is</h2>
+            <p>
+              A moderated, supportive space built for difficult days—without
+              forcing positivity.
+            </p>
+          </div>
+
+          <div class="grid cards">
+            <article class="card">
+              <h3>Peer support</h3>
+              <p>
+                Talk with people who understand the heaviness. No fixing—just
+                listening, validation, and practical coping ideas.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Small wins welcomed</h3>
+              <p>
+                Getting out of bed counts. Drinking water counts. “I’m still
+                here” counts. We celebrate the quiet victories.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Privacy-first by design</h3>
+              <p>
+                Anonymous posting options, clear boundaries, and a culture of
+                consent. Share only what feels safe.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="stories" class="section section--tint" aria-label="Stories">
+        <div class="container">
+          <div class="section__header section__header--row">
+            <div>
+              <h2>Community stories</h2>
+              <p>Real check-ins, real progress—often quiet, always valid.</p>
+            </div>
+            <a class="link" href="#join">Share your story →</a>
+          </div>
+
+          <div class="stack">
+            <article class="story">
+              <div class="story__meta">
+                <span class="avatar" aria-hidden="true">A</span>
+                <div>
+                  <strong>Anonymous_Lily</strong>
+                  <div class="muted">Today</div>
+                </div>
+              </div>
+              <p>
+                Today was challenging, but I managed to go for a short walk.
+                Small steps matter. Thank you for being here.
+              </p>
+              <div class="story__actions" aria-label="Story actions">
+                <button class="chip" type="button">♥ 24</button>
+                <button class="chip" type="button">💬 8</button>
+                <button class="chip" type="button">🔖 Save</button>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="story__meta">
+                <span class="avatar avatar--alt" aria-hidden="true">H</span>
+                <div>
+                  <strong>Hope_Seeker</strong>
+                  <div class="muted">This week</div>
+                </div>
+              </div>
+              <p>
+                I completed my morning routine today. It felt like climbing a
+                mountain, but I did it.
+              </p>
+              <div class="story__actions" aria-label="Story actions">
+                <button class="chip" type="button">♥ 42</button>
+                <button class="chip" type="button">💬 15</button>
+                <button class="chip" type="button">🔖 Save</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="groups" class="section" aria-label="Groups">
+        <div class="container">
+          <div class="section__header">
+            <h2>Find your people</h2>
+            <p>
+              Join small groups that match your pace—daily check-ins, mindful
+              mornings, or simply “quiet company”.
+            </p>
+          </div>
+
+          <div class="grid groups">
+            <article class="tile tile--blue">
+              <h3>Daily Reflections</h3>
+              <p class="muted">Gentle prompts • Low-pressure</p>
+              <a class="button button--small" href="#join">Join group</a>
+            </article>
+            <article class="tile tile--peach">
+              <h3>Mindful Mornings</h3>
+              <p class="muted">Breathwork • Morning support</p>
+              <a class="button button--small" href="#join">Join group</a>
+            </article>
+            <article class="tile tile--mint">
+              <h3>Medication &amp; Side Effects</h3>
+              <p class="muted">Experience sharing • Not medical advice</p>
+              <a class="button button--small" href="#join">Join group</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="resources" class="section section--tint" aria-label="Resources">
+        <div class="container">
+          <div class="section__header">
+            <h2>Resources that meet you where you are</h2>
+            <p>
+              Short practices for tough moments. Pick one—two minutes is enough.
+            </p>
+          </div>
+
+          <div class="grid cards">
+            <article class="card">
+              <h3>60-second grounding</h3>
+              <p class="muted">Look for 5 things, touch 4 things, hear 3…</p>
+              <button class="button button--ghost button--small" type="button" data-open-modal="grounding">
+                Open steps
+              </button>
+            </article>
+            <article class="card">
+              <h3>Box breathing</h3>
+              <p class="muted">In 4 • Hold 4 • Out 4 • Hold 4</p>
+              <button class="button button--ghost button--small" type="button" data-open-modal="breathing">
+                Start timer
+              </button>
+            </article>
+            <article class="card">
+              <h3>Write it out</h3>
+              <p class="muted">A private space to unload (stored locally)</p>
+              <button class="button button--ghost button--small" type="button" data-open-modal="journal">
+                Open journal
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="guidelines" class="section" aria-label="Community guidelines">
+        <div class="container">
+          <div class="section__header">
+            <h2>Community guidelines</h2>
+            <p>Simple rules to keep the space safe and supportive.</p>
+          </div>
+
+          <ol class="rules">
+            <li><strong>Be kind, be gentle.</strong> No shaming, insults, or harassment.</li>
+            <li>
+              <strong>No medical directives.</strong> Share experiences, but don’t tell others what
+              meds to start/stop or diagnose anyone.
+            </li>
+            <li>
+              <strong>Safety first.</strong> If a post suggests imminent danger, moderators may
+              reach out with crisis resources.
+            </li>
+            <li>
+              <strong>Respect privacy.</strong> Don’t share identifying info—yours or anyone else’s.
+            </li>
+            <li><strong>Consent matters.</strong> Ask before giving advice; support is welcome.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="join" class="section section--join" aria-label="Join">
+        <div class="container join">
+          <div class="join__copy">
+            <h2>Join Haven</h2>
+            <p>
+              Start with read-only access, then share when you’re ready. You can
+              post anonymously, mute topics, and set your boundaries.
+            </p>
+            <ul class="checklist">
+              <li>Anonymous posting options</li>
+              <li>Moderation &amp; clear safety pathways</li>
+              <li>Low-pressure groups &amp; daily prompts</li>
+            </ul>
+          </div>
+
+          <form class="form card" data-join-form>
+            <label class="field">
+              <span>Name (optional)</span>
+              <input name="name" autocomplete="nickname" placeholder="How you’d like to appear" />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              />
+            </label>
+            <label class="field">
+              <span>What support are you looking for?</span>
+              <select name="interest">
+                <option value="peer">Peer support &amp; stories</option>
+                <option value="groups">Small groups</option>
+                <option value="resources">Resources &amp; grounding tools</option>
+                <option value="not-sure">Not sure yet</option>
+              </select>
+            </label>
+            <button class="button button--primary" type="submit">
+              Get an invite link
+            </button>
+            <p class="muted small" data-join-status aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container footer__grid">
+        <div>
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">H</span>
+            <span class="brand__text">Haven Community</span>
+          </div>
+          <p class="muted">
+            Peer support for melancholia—soft, steady, and human.
+          </p>
+        </div>
+        <div class="footer__links">
+          <a href="#guidelines">Guidelines</a>
+          <a href="#resources">Resources</a>
+          <a href="#join">Join</a>
+        </div>
+        <div class="footer__fineprint muted small">
+          <p>
+            If you need immediate help, contact local emergency services or a
+            crisis hotline in your country.
+          </p>
+          <p>© <span data-year></span> Haven Community</p>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="modal" data-modal="grounding" aria-label="60-second grounding steps">
+      <form method="dialog" class="modal__card">
+        <h3>60-second grounding</h3>
+        <ol>
+          <li>Look for <strong>5</strong> things you can see.</li>
+          <li>Touch <strong>4</strong> things you can feel.</li>
+          <li>Notice <strong>3</strong> sounds you can hear.</li>
+          <li>Find <strong>2</strong> things you can smell.</li>
+          <li>Name <strong>1</strong> thing you can taste (or imagine).</li>
+        </ol>
+        <div class="modal__actions">
+          <button class="button button--primary" value="close">Close</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="modal" data-modal="breathing" aria-label="Box breathing timer">
+      <form method="dialog" class="modal__card">
+        <h3>Box breathing</h3>
+        <p class="muted">
+          In 4 • Hold 4 • Out 4 • Hold 4. Try 4 rounds.
+        </p>
+        <div class="breath">
+          <div class="breath__stage" data-breath-stage>Ready</div>
+          <div class="breath__time" data-breath-time>00:00</div>
+          <div class="breath__actions">
+            <button class="button button--primary" type="button" data-breath-start>
+              Start
+            </button>
+            <button class="button button--ghost" type="button" data-breath-stop>
+              Stop
+            </button>
+          </div>
+        </div>
+        <div class="modal__actions">
+          <button class="button button--ghost" value="close">Close</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="modal" data-modal="journal" aria-label="Private journal">
+      <form method="dialog" class="modal__card">
+        <h3>Write it out</h3>
+        <p class="muted small">
+          This journal is stored only in your browser on this device.
+        </p>
+        <label class="field">
+          <span>Today I want to say…</span>
+          <textarea name="journal" rows="8" placeholder="Type anything. No one else can see it." data-journal></textarea>
+        </label>
+        <div class="modal__actions">
+          <button class="button button--primary" type="button" data-journal-save>
+            Save
+          </button>
+          <button class="button button--ghost" type="button" data-journal-clear>
+            Clear
+          </button>
+          <button class="button button--ghost" value="close">Close</button>
+        </div>
+        <p class="muted small" data-journal-status aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
